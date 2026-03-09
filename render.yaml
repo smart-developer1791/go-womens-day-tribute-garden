@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: go-womens-day-tribute-garden
+    env: go
+    plan: free
+    buildCommand: |
+      mkdir -p data
+      if [ ! -f go.mod ]; then
+        go mod init womens-day-tribute
+      fi
+      go mod tidy
+      go build -o womens-day-tribute .
+    startCommand: ./womens-day-tribute

@@ -1,0 +1,1575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women's Day Tribute Garden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script
+      defer
+      src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      [x-cloak] {
+        display: none !important;
+      }
+      body {
+        font-family: "Lato", sans-serif;
+      }
+      .font-elegant {
+        font-family: "Cormorant Garamond", serif;
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen overflow-x-hidden bg-gradient-to-br from-rose-50 via-pink-50 to-fuchsia-50"
+  >
+    <svg
+      class="fixed inset-0 w-full h-full pointer-events-none"
+      style="z-index: 0"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <defs>
+        <linearGradient id="roseGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #f43f5e" />
+          <stop offset="50%" style="stop-color: #ec4899" />
+          <stop offset="100%" style="stop-color: #f43f5e" />
+        </linearGradient>
+        <linearGradient id="roseGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #fb7185" />
+          <stop offset="100%" style="stop-color: #f472b6" />
+        </linearGradient>
+        <linearGradient id="roseGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #fda4af" />
+          <stop offset="100%" style="stop-color: #f9a8d4" />
+        </linearGradient>
+        <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #22c55e" />
+          <stop offset="100%" style="stop-color: #16a34a" />
+        </linearGradient>
+        <linearGradient id="butterflyGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #a855f7" />
+          <stop offset="50%" style="stop-color: #ec4899" />
+          <stop offset="100%" style="stop-color: #f43f5e" />
+        </linearGradient>
+        <linearGradient id="butterflyGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #3b82f6" />
+          <stop offset="50%" style="stop-color: #8b5cf6" />
+          <stop offset="100%" style="stop-color: #d946ef" />
+        </linearGradient>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="2" result="coloredBlur" />
+          <feMerge>
+            <feMergeNode in="coloredBlur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+        <filter id="softGlow">
+          <feGaussianBlur stdDeviation="3" result="coloredBlur" />
+          <feMerge>
+            <feMergeNode in="coloredBlur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+
+      <g class="roses">
+        <g transform="translate(80, 120)">
+          <g>
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              values="-5;5;-5"
+              dur="6s"
+              repeatCount="indefinite"
+            />
+            <path
+              d="M0,60 Q-5,40 -3,20 Q0,0 3,20 Q5,40 0,60"
+              fill="url(#leafGrad)"
+              opacity="0.9"
+            >
+              <animate
+                attributeName="d"
+                values="M0,60 Q-5,40 -3,20 Q0,0 3,20 Q5,40 0,60;M0,60 Q-8,40 -3,20 Q0,0 3,20 Q8,40 0,60;M0,60 Q-5,40 -3,20 Q0,0 3,20 Q5,40 0,60"
+                dur="4s"
+                repeatCount="indefinite"
+              />
+            </path>
+            <ellipse
+              cx="0"
+              cy="0"
+              rx="18"
+              ry="16"
+              fill="url(#roseGrad1)"
+              filter="url(#glow)"
+            />
+            <ellipse
+              cx="-8"
+              cy="-3"
+              rx="12"
+              ry="10"
+              fill="url(#roseGrad2)"
+              transform="rotate(-30)"
+            />
+            <ellipse
+              cx="8"
+              cy="-3"
+              rx="12"
+              ry="10"
+              fill="url(#roseGrad2)"
+              transform="rotate(30)"
+            />
+            <ellipse cx="0" cy="-8" rx="10" ry="8" fill="url(#roseGrad3)" />
+            <ellipse
+              cx="-5"
+              cy="5"
+              rx="9"
+              ry="7"
+              fill="url(#roseGrad2)"
+              transform="rotate(-15)"
+            />
+            <ellipse
+              cx="5"
+              cy="5"
+              rx="9"
+              ry="7"
+              fill="url(#roseGrad2)"
+              transform="rotate(15)"
+            />
+            <circle cx="0" cy="0" r="5" fill="#fecdd3" />
+            <animateTransform
+              attributeName="transform"
+              type="scale"
+              values="1;1.05;1"
+              dur="3s"
+              repeatCount="indefinite"
+              additive="sum"
+            />
+          </g>
+        </g>
+
+        <g
+          transform="translate(95%, 180)"
+          style="transform: translateX(calc(95% - 50px))"
+        >
+          <g>
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              values="3;-3;3"
+              dur="5s"
+              repeatCount="indefinite"
+            />
+            <path
+              d="M0,50 Q-4,30 -2,15 Q0,0 2,15 Q4,30 0,50"
+              fill="url(#leafGrad)"
+              opacity="0.9"
+            />
+            <ellipse
+              cx="0"
+              cy="0"
+              rx="15"
+              ry="13"
+              fill="url(#roseGrad2)"
+              filter="url(#glow)"
+            />
+            <ellipse
+              cx="-6"
+              cy="-2"
+              rx="10"
+              ry="8"
+              fill="url(#roseGrad3)"
+              transform="rotate(-25)"
+            />
+            <ellipse
+              cx="6"
+              cy="-2"
+              rx="10"
+              ry="8"
+              fill="url(#roseGrad3)"
+              transform="rotate(25)"
+            />
+            <ellipse cx="0" cy="-6" rx="8" ry="6" fill="#fecdd3" />
+            <circle cx="0" cy="0" r="4" fill="#fff1f2" />
+            <animateTransform
+              attributeName="transform"
+              type="scale"
+              values="1;1.08;1"
+              dur="4s"
+              repeatCount="indefinite"
+              additive="sum"
+            />
+          </g>
+        </g>
+      </g>
+
+      <g class="butterflies">
+        <g transform="translate(150, 200)">
+          <animateMotion
+            dur="20s"
+            repeatCount="indefinite"
+            path="M0,0 C100,-100 200,50 350,-50 C500,-150 400,100 250,50 C100,0 50,100 0,0"
+          />
+          <g>
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              values="-10;10;-10"
+              dur="0.3s"
+              repeatCount="indefinite"
+            />
+            <path
+              d="M-20,-15 Q-30,-30 -15,-25 Q-5,-20 0,0 Q-5,20 -15,25 Q-30,30 -20,15 Q-10,0 -20,-15"
+              fill="url(#butterflyGrad1)"
+              opacity="0.85"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;-40;0"
+                dur="0.15s"
+                repeatCount="indefinite"
+                origin="0 0"
+              />
+            </path>
+            <path
+              d="M20,-15 Q30,-30 15,-25 Q5,-20 0,0 Q5,20 15,25 Q30,30 20,15 Q10,0 20,-15"
+              fill="url(#butterflyGrad1)"
+              opacity="0.85"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;40;0"
+                dur="0.15s"
+                repeatCount="indefinite"
+                origin="0 0"
+              />
+            </path>
+            <ellipse cx="0" cy="0" rx="3" ry="12" fill="#1e1b4b" />
+            <circle cx="-2" cy="-14" r="2" fill="#1e1b4b" />
+            <circle cx="2" cy="-14" r="2" fill="#1e1b4b" />
+            <path
+              d="M-2,-14 Q-5,-22 -3,-25"
+              stroke="#1e1b4b"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M2,-14 Q5,-22 3,-25"
+              stroke="#1e1b4b"
+              stroke-width="1"
+              fill="none"
+            />
+          </g>
+        </g>
+
+        <g transform="translate(600, 350)">
+          <animateMotion
+            dur="25s"
+            repeatCount="indefinite"
+            path="M0,0 C-150,-80 -100,100 -300,20 C-500,-60 -350,150 -150,80 C50,10 100,-50 0,0"
+          />
+          <g>
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              values="5;-5;5"
+              dur="0.25s"
+              repeatCount="indefinite"
+            />
+            <path
+              d="M-18,-12 Q-28,-25 -12,-20 Q-4,-15 0,0 Q-4,15 -12,20 Q-28,25 -18,12 Q-8,0 -18,-12"
+              fill="url(#butterflyGrad2)"
+              opacity="0.8"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;-35;0"
+                dur="0.12s"
+                repeatCount="indefinite"
+              />
+            </path>
+            <path
+              d="M18,-12 Q28,-25 12,-20 Q4,-15 0,0 Q4,15 12,20 Q28,25 18,12 Q8,0 18,-12"
+              fill="url(#butterflyGrad2)"
+              opacity="0.8"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;35;0"
+                dur="0.12s"
+                repeatCount="indefinite"
+              />
+            </path>
+            <ellipse cx="0" cy="0" rx="2.5" ry="10" fill="#312e81" />
+            <circle cx="0" cy="-11" r="3" fill="#312e81" />
+          </g>
+        </g>
+
+        <g transform="translate(900, 150)">
+          <animateMotion
+            dur="18s"
+            repeatCount="indefinite"
+            path="M0,0 C-80,120 50,200 -100,280 C-250,360 -50,100 0,0"
+          />
+          <g transform="scale(0.7)">
+            <path
+              d="M-20,-15 Q-32,-28 -14,-22 Q-5,-18 0,0 Q-5,18 -14,22 Q-32,28 -20,15"
+              fill="#f472b6"
+              opacity="0.75"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;-45;0"
+                dur="0.18s"
+                repeatCount="indefinite"
+              />
+            </path>
+            <path
+              d="M20,-15 Q32,-28 14,-22 Q5,-18 0,0 Q5,18 14,22 Q32,28 20,15"
+              fill="#f472b6"
+              opacity="0.75"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                values="0;45;0"
+                dur="0.18s"
+                repeatCount="indefinite"
+              />
+            </path>
+            <ellipse cx="0" cy="0" rx="2" ry="9" fill="#831843" />
+          </g>
+        </g>
+      </g>
+
+      <g class="petals">
+        <g>
+          <animateMotion
+            dur="12s"
+            repeatCount="indefinite"
+            path="M50,-50 C100,100 150,300 100,600 C50,900 150,1100 200,1300"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;360;720"
+            dur="12s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="8" ry="12" fill="#fda4af" opacity="0.7">
+            <animate
+              attributeName="opacity"
+              values="0.7;0.4;0.7"
+              dur="3s"
+              repeatCount="indefinite"
+            />
+          </ellipse>
+        </g>
+        <g>
+          <animateMotion
+            dur="15s"
+            repeatCount="indefinite"
+            path="M200,-30 C250,150 180,350 220,600 C260,850 200,1000 180,1300"
+            begin="2s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;-360;-720"
+            dur="15s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="6" ry="10" fill="#f9a8d4" opacity="0.6" />
+        </g>
+        <g>
+          <animateMotion
+            dur="18s"
+            repeatCount="indefinite"
+            path="M400,-40 C350,200 420,400 380,650 C340,900 400,1100 420,1300"
+            begin="4s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;540"
+            dur="18s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="7" ry="11" fill="#fbcfe8" opacity="0.65" />
+        </g>
+        <g>
+          <animateMotion
+            dur="14s"
+            repeatCount="indefinite"
+            path="M600,-20 C550,180 620,380 580,620 C540,860 600,1050 620,1300"
+            begin="1s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;-480"
+            dur="14s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="9" ry="13" fill="#fecdd3" opacity="0.55" />
+        </g>
+        <g>
+          <animateMotion
+            dur="16s"
+            repeatCount="indefinite"
+            path="M800,-35 C750,150 820,350 780,580 C740,810 800,1000 820,1300"
+            begin="3s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;600"
+            dur="16s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="5" ry="9" fill="#f472b6" opacity="0.5" />
+        </g>
+        <g>
+          <animateMotion
+            dur="20s"
+            repeatCount="indefinite"
+            path="M1000,-25 C950,200 1020,420 980,680 C940,940 1000,1150 1020,1300"
+            begin="5s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;-720"
+            dur="20s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="7" ry="10" fill="#fda4af" opacity="0.6" />
+        </g>
+        <g>
+          <animateMotion
+            dur="13s"
+            repeatCount="indefinite"
+            path="M1200,-45 C1150,120 1220,320 1180,550 C1140,780 1200,980 1220,1300"
+            begin="0.5s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;420"
+            dur="13s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="8" ry="11" fill="#f9a8d4" opacity="0.55" />
+        </g>
+        <g>
+          <animateMotion
+            dur="17s"
+            repeatCount="indefinite"
+            path="M300,-55 C280,180 350,400 310,650 C270,900 330,1100 350,1300"
+            begin="6s"
+          />
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="0;-540"
+            dur="17s"
+            repeatCount="indefinite"
+          />
+          <ellipse rx="6" ry="9" fill="#ec4899" opacity="0.45" />
+        </g>
+      </g>
+
+      <g class="sparkles">
+        <circle cx="120" cy="300" r="3" fill="#fdf2f8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2s"
+            repeatCount="indefinite"
+          />
+          <animate
+            attributeName="r"
+            values="2;4;2"
+            dur="2s"
+            repeatCount="indefinite"
+          />
+        </circle>
+        <circle cx="280" cy="450" r="2" fill="#fce7f3">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2.5s"
+            repeatCount="indefinite"
+            begin="0.5s"
+          />
+          <animate
+            attributeName="r"
+            values="1;3;1"
+            dur="2.5s"
+            repeatCount="indefinite"
+            begin="0.5s"
+          />
+        </circle>
+        <circle cx="450" cy="200" r="2.5" fill="#fbcfe8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="1.8s"
+            repeatCount="indefinite"
+            begin="1s"
+          />
+          <animate
+            attributeName="r"
+            values="1.5;3.5;1.5"
+            dur="1.8s"
+            repeatCount="indefinite"
+            begin="1s"
+          />
+        </circle>
+        <circle cx="700" cy="380" r="2" fill="#fdf2f8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2.2s"
+            repeatCount="indefinite"
+            begin="0.3s"
+          />
+        </circle>
+        <circle cx="850" cy="250" r="3" fill="#fce7f3">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="1.5s"
+            repeatCount="indefinite"
+            begin="0.8s"
+          />
+          <animate
+            attributeName="r"
+            values="2;5;2"
+            dur="1.5s"
+            repeatCount="indefinite"
+            begin="0.8s"
+          />
+        </circle>
+        <circle cx="950" cy="500" r="2" fill="#f9a8d4">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2.8s"
+            repeatCount="indefinite"
+            begin="1.5s"
+          />
+        </circle>
+        <circle cx="1100" cy="180" r="2.5" fill="#fdf2f8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2s"
+            repeatCount="indefinite"
+            begin="0.2s"
+          />
+        </circle>
+        <circle cx="200" cy="550" r="2" fill="#fce7f3">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2.3s"
+            repeatCount="indefinite"
+            begin="1.2s"
+          />
+        </circle>
+        <circle cx="550" cy="620" r="3" fill="#fbcfe8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="1.7s"
+            repeatCount="indefinite"
+            begin="0.7s"
+          />
+          <animate
+            attributeName="r"
+            values="2;4;2"
+            dur="1.7s"
+            repeatCount="indefinite"
+            begin="0.7s"
+          />
+        </circle>
+        <circle cx="1000" cy="420" r="2" fill="#fdf2f8">
+          <animate
+            attributeName="opacity"
+            values="0;1;0"
+            dur="2.6s"
+            repeatCount="indefinite"
+            begin="0.4s"
+          />
+        </circle>
+      </g>
+
+      <g class="hearts">
+        <g transform="translate(180, 500)">
+          <animateMotion
+            dur="8s"
+            repeatCount="indefinite"
+            path="M0,0 Q20,-30 0,-60 Q-20,-30 0,0"
+          />
+          <path
+            d="M0,5 C-5,0 -10,-5 -10,-10 C-10,-15 -5,-18 0,-15 C5,-18 10,-15 10,-10 C10,-5 5,0 0,5"
+            fill="#f472b6"
+            opacity="0.6"
+            filter="url(#softGlow)"
+          >
+            <animate
+              attributeName="opacity"
+              values="0.6;0.3;0.6"
+              dur="2s"
+              repeatCount="indefinite"
+            />
+            <animateTransform
+              attributeName="transform"
+              type="scale"
+              values="1;1.2;1"
+              dur="1s"
+              repeatCount="indefinite"
+            />
+          </path>
+        </g>
+        <g transform="translate(750, 280)">
+          <animateMotion
+            dur="10s"
+            repeatCount="indefinite"
+            path="M0,0 Q-30,-40 0,-80 Q30,-40 0,0"
+          />
+          <path
+            d="M0,6 C-6,0 -12,-6 -12,-12 C-12,-18 -6,-22 0,-18 C6,-22 12,-18 12,-12 C12,-6 6,0 0,6"
+            fill="#ec4899"
+            opacity="0.5"
+            filter="url(#softGlow)"
+          >
+            <animate
+              attributeName="opacity"
+              values="0.5;0.25;0.5"
+              dur="2.5s"
+              repeatCount="indefinite"
+            />
+            <animateTransform
+              attributeName="transform"
+              type="scale"
+              values="1;1.15;1"
+              dur="1.2s"
+              repeatCount="indefinite"
+            />
+          </path>
+        </g>
+        <g transform="translate(1050, 450)">
+          <animateMotion
+            dur="9s"
+            repeatCount="indefinite"
+            path="M0,0 Q25,-35 0,-70 Q-25,-35 0,0"
+          />
+          <path
+            d="M0,4 C-4,0 -8,-4 -8,-8 C-8,-12 -4,-15 0,-12 C4,-15 8,-12 8,-8 C8,-4 4,0 0,4"
+            fill="#fb7185"
+            opacity="0.55"
+            filter="url(#softGlow)"
+          >
+            <animate
+              attributeName="opacity"
+              values="0.55;0.3;0.55"
+              dur="1.8s"
+              repeatCount="indefinite"
+            />
+            <animateTransform
+              attributeName="transform"
+              type="scale"
+              values="1;1.25;1"
+              dur="0.9s"
+              repeatCount="indefinite"
+            />
+          </path>
+        </g>
+      </g>
+
+      <g class="ribbons">
+        <path
+          d="M-50,700 Q200,650 400,680 Q600,710 800,660 Q1000,610 1200,650 Q1400,690 1600,640"
+          stroke="url(#roseGrad2)"
+          stroke-width="3"
+          fill="none"
+          opacity="0.3"
+        >
+          <animate
+            attributeName="d"
+            values="M-50,700 Q200,650 400,680 Q600,710 800,660 Q1000,610 1200,650 Q1400,690 1600,640;M-50,680 Q200,720 400,690 Q600,660 800,700 Q1000,740 1200,700 Q1400,660 1600,700;M-50,700 Q200,650 400,680 Q600,710 800,660 Q1000,610 1200,650 Q1400,690 1600,640"
+            dur="8s"
+            repeatCount="indefinite"
+          />
+        </path>
+        <path
+          d="M-50,750 Q250,700 500,740 Q750,780 1000,720 Q1250,660 1500,710 Q1750,760 2000,700"
+          stroke="url(#roseGrad3)"
+          stroke-width="2"
+          fill="none"
+          opacity="0.25"
+        >
+          <animate
+            attributeName="d"
+            values="M-50,750 Q250,700 500,740 Q750,780 1000,720 Q1250,660 1500,710 Q1750,760 2000,700;M-50,720 Q250,770 500,720 Q750,670 1000,730 Q1250,790 1500,740 Q1750,690 2000,750;M-50,750 Q250,700 500,740 Q750,780 1000,720 Q1250,660 1500,710 Q1750,760 2000,700"
+            dur="10s"
+            repeatCount="indefinite"
+          />
+        </path>
+      </g>
+    </svg>
+
+    <div
+      class="relative z-10 min-h-screen"
+      x-data="tributeApp()"
+      x-init="init()"
+    >
+      <header class="py-8 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+          <h1
+            class="font-elegant text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-pink-600 to-fuchsia-600 mb-4"
+          >
+            Women's Day Tribute Garden
+          </h1>
+          <p
+            class="text-lg md:text-xl text-rose-700/80 font-light max-w-2xl mx-auto"
+          >
+            Plant a flower of gratitude for the amazing women who inspire your
+            life
+          </p>
+          <div class="mt-6 flex justify-center gap-4">
+            <button
+              @click="showCreateModal = true"
+              class="px-8 py-3 bg-gradient-to-r from-rose-500 to-pink-500 text-white font-semibold rounded-full shadow-lg shadow-rose-500/30 hover:shadow-xl hover:shadow-rose-500/40 hover:scale-105 transition-all duration-300"
+            >
+              Plant a Tribute
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="px-4 py-4 max-w-7xl mx-auto">
+        <div class="flex flex-wrap justify-center gap-2 mb-8">
+          <button
+            @click="filterCategory = 'all'; fetchTributes()"
+            :class="filterCategory === 'all' ? 'bg-rose-500 text-white' : 'bg-white/60 text-rose-700 hover:bg-white/80'"
+            class="px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm transition-all duration-300"
+          >
+            All Tributes
+          </button>
+          <template x-for="cat in categories" :key="cat.value">
+            <button
+              @click="filterCategory = cat.value; fetchTributes()"
+              :class="filterCategory === cat.value ? 'bg-rose-500 text-white' : 'bg-white/60 text-rose-700 hover:bg-white/80'"
+              class="px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm transition-all duration-300"
+              x-text="cat.label"
+            ></button>
+          </template>
+        </div>
+      </div>
+
+      <main class="px-4 pb-12 max-w-7xl mx-auto">
+        <div x-show="loading" class="text-center py-12">
+          <div
+            class="inline-block w-12 h-12 border-4 border-rose-300 border-t-rose-600 rounded-full animate-spin"
+          ></div>
+          <p class="mt-4 text-rose-600">Loading tributes...</p>
+        </div>
+
+        <div
+          x-show="!loading && tributes.length === 0"
+          class="text-center py-16"
+        >
+          <div class="text-6xl mb-4">
+            <svg
+              class="w-24 h-24 mx-auto text-rose-300"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-elegant font-semibold text-rose-700 mb-2">
+            No tributes yet
+          </h3>
+          <p class="text-rose-600/70">Be the first to plant a tribute!</p>
+        </div>
+
+        <div
+          x-show="!loading && tributes.length > 0"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <template x-for="tribute in tributes" :key="tribute.id">
+            <div
+              class="group bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg shadow-rose-500/10 border border-white/50 hover:shadow-xl hover:shadow-rose-500/20 hover:scale-[1.02] transition-all duration-300 relative overflow-hidden"
+            >
+              <div class="absolute top-4 right-4 w-12 h-12">
+                <svg
+                  :class="getFlowerClass(tribute.flower_type)"
+                  viewBox="0 0 50 50"
+                  class="w-full h-full"
+                >
+                  <template x-if="tribute.flower_type === 'rose'">
+                    <g>
+                      <ellipse cx="25" cy="25" rx="12" ry="11" fill="#f43f5e" />
+                      <ellipse cx="20" cy="22" rx="8" ry="7" fill="#fb7185" />
+                      <ellipse cx="30" cy="22" rx="8" ry="7" fill="#fb7185" />
+                      <ellipse cx="25" cy="18" rx="6" ry="5" fill="#fda4af" />
+                      <circle cx="25" cy="25" r="4" fill="#fecdd3" />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'tulip'">
+                    <g>
+                      <path
+                        d="M25,35 L25,48"
+                        stroke="#16a34a"
+                        stroke-width="3"
+                      />
+                      <path
+                        d="M20,10 Q25,0 30,10 L32,25 Q25,30 18,25 Z"
+                        fill="#f472b6"
+                      />
+                      <path
+                        d="M22,12 Q25,5 28,12 L29,22 Q25,25 21,22 Z"
+                        fill="#f9a8d4"
+                      />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'lily'">
+                    <g>
+                      <path
+                        d="M25,15 Q35,20 30,30 Q25,35 25,35 Q25,35 20,30 Q15,20 25,15"
+                        fill="#fef3c7"
+                      />
+                      <path
+                        d="M25,15 Q30,25 25,35"
+                        stroke="#fbbf24"
+                        stroke-width="1"
+                        fill="none"
+                      />
+                      <ellipse cx="25" cy="12" rx="3" ry="5" fill="#fef9c3" />
+                      <ellipse
+                        cx="18"
+                        cy="18"
+                        rx="5"
+                        ry="8"
+                        fill="#fef3c7"
+                        transform="rotate(-30, 18, 18)"
+                      />
+                      <ellipse
+                        cx="32"
+                        cy="18"
+                        rx="5"
+                        ry="8"
+                        fill="#fef3c7"
+                        transform="rotate(30, 32, 18)"
+                      />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'orchid'">
+                    <g>
+                      <ellipse cx="25" cy="20" rx="15" ry="8" fill="#d946ef" />
+                      <ellipse
+                        cx="18"
+                        cy="25"
+                        rx="8"
+                        ry="12"
+                        fill="#e879f9"
+                        transform="rotate(-20, 18, 25)"
+                      />
+                      <ellipse
+                        cx="32"
+                        cy="25"
+                        rx="8"
+                        ry="12"
+                        fill="#e879f9"
+                        transform="rotate(20, 32, 25)"
+                      />
+                      <ellipse cx="25" cy="28" rx="6" ry="8" fill="#f0abfc" />
+                      <circle cx="25" cy="20" r="4" fill="#fae8ff" />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'sunflower'">
+                    <g>
+                      <ellipse
+                        cx="12"
+                        cy="25"
+                        rx="4"
+                        ry="10"
+                        fill="#facc15"
+                        transform="rotate(-60, 12, 25)"
+                      />
+                      <ellipse cx="25" cy="12" rx="4" ry="10" fill="#facc15" />
+                      <ellipse
+                        cx="38"
+                        cy="25"
+                        rx="4"
+                        ry="10"
+                        fill="#facc15"
+                        transform="rotate(60, 38, 25)"
+                      />
+                      <ellipse
+                        cx="15"
+                        cy="35"
+                        rx="4"
+                        ry="10"
+                        fill="#fde047"
+                        transform="rotate(-120, 15, 35)"
+                      />
+                      <ellipse
+                        cx="35"
+                        cy="35"
+                        rx="4"
+                        ry="10"
+                        fill="#fde047"
+                        transform="rotate(120, 35, 35)"
+                      />
+                      <circle cx="25" cy="25" r="10" fill="#78350f" />
+                      <circle cx="25" cy="25" r="7" fill="#92400e" />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'peony'">
+                    <g>
+                      <circle cx="25" cy="25" r="15" fill="#fb7185" />
+                      <ellipse
+                        cx="18"
+                        cy="20"
+                        rx="8"
+                        ry="6"
+                        fill="#fda4af"
+                        transform="rotate(-20)"
+                      />
+                      <ellipse
+                        cx="32"
+                        cy="20"
+                        rx="8"
+                        ry="6"
+                        fill="#fda4af"
+                        transform="rotate(20)"
+                      />
+                      <ellipse cx="25" cy="30" rx="10" ry="6" fill="#fda4af" />
+                      <ellipse cx="20" cy="28" rx="6" ry="4" fill="#fecdd3" />
+                      <ellipse cx="30" cy="28" rx="6" ry="4" fill="#fecdd3" />
+                      <circle cx="25" cy="22" r="5" fill="#fecdd3" />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'dahlia'">
+                    <g>
+                      <ellipse cx="25" cy="10" rx="3" ry="8" fill="#c026d3" />
+                      <ellipse
+                        cx="15"
+                        cy="15"
+                        rx="3"
+                        ry="8"
+                        fill="#d946ef"
+                        transform="rotate(-45, 15, 15)"
+                      />
+                      <ellipse
+                        cx="35"
+                        cy="15"
+                        rx="3"
+                        ry="8"
+                        fill="#d946ef"
+                        transform="rotate(45, 35, 15)"
+                      />
+                      <ellipse
+                        cx="10"
+                        cy="25"
+                        rx="3"
+                        ry="8"
+                        fill="#e879f9"
+                        transform="rotate(-90, 10, 25)"
+                      />
+                      <ellipse
+                        cx="40"
+                        cy="25"
+                        rx="3"
+                        ry="8"
+                        fill="#e879f9"
+                        transform="rotate(90, 40, 25)"
+                      />
+                      <ellipse
+                        cx="15"
+                        cy="35"
+                        rx="3"
+                        ry="8"
+                        fill="#f0abfc"
+                        transform="rotate(-135, 15, 35)"
+                      />
+                      <ellipse
+                        cx="35"
+                        cy="35"
+                        rx="3"
+                        ry="8"
+                        fill="#f0abfc"
+                        transform="rotate(135, 35, 35)"
+                      />
+                      <ellipse
+                        cx="25"
+                        cy="40"
+                        rx="3"
+                        ry="8"
+                        fill="#f5d0fe"
+                        transform="rotate(180, 25, 40)"
+                      />
+                      <circle cx="25" cy="25" r="8" fill="#a21caf" />
+                    </g>
+                  </template>
+                  <template x-if="tribute.flower_type === 'magnolia'">
+                    <g>
+                      <ellipse cx="25" cy="15" rx="6" ry="12" fill="#fdf4ff" />
+                      <ellipse
+                        cx="15"
+                        cy="22"
+                        rx="6"
+                        ry="12"
+                        fill="#fae8ff"
+                        transform="rotate(-40, 15, 22)"
+                      />
+                      <ellipse
+                        cx="35"
+                        cy="22"
+                        rx="6"
+                        ry="12"
+                        fill="#fae8ff"
+                        transform="rotate(40, 35, 22)"
+                      />
+                      <ellipse
+                        cx="18"
+                        cy="32"
+                        rx="5"
+                        ry="10"
+                        fill="#f5d0fe"
+                        transform="rotate(-70, 18, 32)"
+                      />
+                      <ellipse
+                        cx="32"
+                        cy="32"
+                        rx="5"
+                        ry="10"
+                        fill="#f5d0fe"
+                        transform="rotate(70, 32, 32)"
+                      />
+                      <ellipse cx="25" cy="28" rx="4" ry="6" fill="#fdf4ff" />
+                      <circle cx="25" cy="25" r="5" fill="#f9a8d4" />
+                    </g>
+                  </template>
+                </svg>
+              </div>
+
+              <div class="pr-14">
+                <span
+                  :class="getCategoryColor(tribute.category)"
+                  class="inline-block px-3 py-1 rounded-full text-xs font-medium mb-3"
+                  x-text="getCategoryLabel(tribute.category)"
+                ></span>
+                <h3
+                  class="font-elegant text-2xl font-semibold text-rose-800 mb-2"
+                  x-text="tribute.recipient_name"
+                ></h3>
+                <p
+                  class="text-rose-700/80 text-sm mb-4 line-clamp-3"
+                  x-text="tribute.message"
+                ></p>
+                <div class="flex items-center justify-between">
+                  <p class="text-rose-500 text-sm">
+                    <span class="opacity-70">From:</span>
+                    <span
+                      class="font-medium"
+                      x-text="tribute.sender_name"
+                    ></span>
+                  </p>
+                  <button
+                    @click="deleteTribute(tribute.id)"
+                    class="opacity-0 group-hover:opacity-100 text-rose-400 hover:text-rose-600 transition-all duration-300 p-2 rounded-full hover:bg-rose-100"
+                  >
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </template>
+        </div>
+      </main>
+
+      <div
+        x-show="showCreateModal"
+        x-cloak
+        class="fixed inset-0 z-50 flex items-center justify-center p-4"
+        @keydown.escape.window="showCreateModal = false"
+      >
+        <div
+          class="absolute inset-0 bg-black/30 backdrop-blur-sm"
+          @click="showCreateModal = false"
+        ></div>
+
+        <div
+          class="relative bg-white/90 backdrop-blur-xl rounded-3xl shadow-2xl shadow-rose-500/20 w-full max-w-lg max-h-[90vh] overflow-y-auto"
+          @click.stop
+        >
+          <div class="p-8">
+            <div class="text-center mb-6">
+              <h2 class="font-elegant text-3xl font-bold text-rose-700">
+                Plant a Tribute
+              </h2>
+              <p class="text-rose-600/70 mt-2">
+                Honor someone special in your life
+              </p>
+            </div>
+
+            <form @submit.prevent="submitTribute()" class="space-y-5">
+              <div>
+                <label class="block text-sm font-medium text-rose-700 mb-2"
+                  >Recipient's Name</label
+                >
+                <input
+                  type="text"
+                  x-model="form.recipient_name"
+                  @blur="validateField('recipient_name')"
+                  @input.debounce.500ms="validateField('recipient_name')"
+                  :class="fieldErrors.recipient_name ? 'border-red-400 focus:ring-red-400' : 'border-rose-200 focus:ring-rose-400'"
+                  class="w-full px-4 py-3 bg-white/80 border-2 rounded-xl focus:outline-none focus:ring-2 transition-all duration-300"
+                  placeholder="Who are you honoring?"
+                />
+                <p
+                  x-show="fieldErrors.recipient_name"
+                  x-text="fieldErrors.recipient_name"
+                  class="mt-1 text-sm text-red-500"
+                ></p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-rose-700 mb-2"
+                  >Your Name</label
+                >
+                <input
+                  type="text"
+                  x-model="form.sender_name"
+                  @blur="validateField('sender_name')"
+                  @input.debounce.500ms="validateField('sender_name')"
+                  :class="fieldErrors.sender_name ? 'border-red-400 focus:ring-red-400' : 'border-rose-200 focus:ring-rose-400'"
+                  class="w-full px-4 py-3 bg-white/80 border-2 rounded-xl focus:outline-none focus:ring-2 transition-all duration-300"
+                  placeholder="Your name"
+                />
+                <p
+                  x-show="fieldErrors.sender_name"
+                  x-text="fieldErrors.sender_name"
+                  class="mt-1 text-sm text-red-500"
+                ></p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-rose-700 mb-2"
+                  >Category</label
+                >
+                <select
+                  x-model="form.category"
+                  @change="validateField('category')"
+                  :class="fieldErrors.category ? 'border-red-400 focus:ring-red-400' : 'border-rose-200 focus:ring-rose-400'"
+                  class="w-full px-4 py-3 bg-white/80 border-2 rounded-xl focus:outline-none focus:ring-2 transition-all duration-300"
+                >
+                  <option value="">Select relationship</option>
+                  <template x-for="cat in categories" :key="cat.value">
+                    <option :value="cat.value" x-text="cat.label"></option>
+                  </template>
+                </select>
+                <p
+                  x-show="fieldErrors.category"
+                  x-text="fieldErrors.category"
+                  class="mt-1 text-sm text-red-500"
+                ></p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-rose-700 mb-2"
+                  >Choose a Flower</label
+                >
+                <div class="grid grid-cols-4 gap-3">
+                  <template x-for="flower in flowers" :key="flower.value">
+                    <button
+                      type="button"
+                      @click="form.flower_type = flower.value; validateField('flower_type')"
+                      :class="form.flower_type === flower.value ? 'ring-2 ring-rose-500 bg-rose-50' : 'bg-white/60 hover:bg-white/80'"
+                      class="p-3 rounded-xl border border-rose-200 transition-all duration-300 flex flex-col items-center gap-1"
+                    >
+                      <span class="text-2xl" x-text="flower.emoji"></span>
+                      <span
+                        class="text-xs text-rose-600"
+                        x-text="flower.label"
+                      ></span>
+                    </button>
+                  </template>
+                </div>
+                <p
+                  x-show="fieldErrors.flower_type"
+                  x-text="fieldErrors.flower_type"
+                  class="mt-1 text-sm text-red-500"
+                ></p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-rose-700 mb-2"
+                  >Your Message</label
+                >
+                <textarea
+                  x-model="form.message"
+                  @blur="validateField('message')"
+                  @input.debounce.500ms="validateField('message')"
+                  :class="fieldErrors.message ? 'border-red-400 focus:ring-red-400' : 'border-rose-200 focus:ring-rose-400'"
+                  class="w-full px-4 py-3 bg-white/80 border-2 rounded-xl focus:outline-none focus:ring-2 transition-all duration-300 resize-none"
+                  rows="4"
+                  placeholder="Share your heartfelt message..."
+                ></textarea>
+                <div class="flex justify-between mt-1">
+                  <p
+                    x-show="fieldErrors.message"
+                    x-text="fieldErrors.message"
+                    class="text-sm text-red-500"
+                  ></p>
+                  <p
+                    class="text-xs text-rose-400 ml-auto"
+                    x-text="`${form.message.length}/1000`"
+                  ></p>
+                </div>
+              </div>
+
+              <div
+                x-show="submitError"
+                class="p-4 bg-red-50 border border-red-200 rounded-xl"
+              >
+                <p class="text-red-600 text-sm" x-text="submitError"></p>
+              </div>
+
+              <div class="flex gap-4 pt-4">
+                <button
+                  type="button"
+                  @click="showCreateModal = false; resetForm()"
+                  class="flex-1 px-6 py-3 bg-rose-100 text-rose-700 font-medium rounded-xl hover:bg-rose-200 transition-all duration-300"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="submit"
+                  :disabled="submitting"
+                  class="flex-1 px-6 py-3 bg-gradient-to-r from-rose-500 to-pink-500 text-white font-medium rounded-xl hover:shadow-lg hover:shadow-rose-500/30 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  <span x-show="!submitting">Plant Tribute</span>
+                  <span
+                    x-show="submitting"
+                    class="flex items-center justify-center gap-2"
+                  >
+                    <svg class="w-5 h-5 animate-spin" viewBox="0 0 24 24">
+                      <circle
+                        class="opacity-25"
+                        cx="12"
+                        cy="12"
+                        r="10"
+                        stroke="currentColor"
+                        stroke-width="4"
+                        fill="none"
+                      />
+                      <path
+                        class="opacity-75"
+                        fill="currentColor"
+                        d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                      />
+                    </svg>
+                    Planting...
+                  </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div
+        x-show="notification.show"
+        x-cloak
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 translate-y-4"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 translate-y-0"
+        x-transition:leave-end="opacity-0 translate-y-4"
+        class="fixed bottom-6 right-6 z-50"
+      >
+        <div
+          :class="notification.type === 'success' ? 'bg-green-500' : 'bg-red-500'"
+          class="px-6 py-4 rounded-xl text-white shadow-lg flex items-center gap-3"
+        >
+          <svg
+            x-show="notification.type === 'success'"
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M5 13l4 4L19 7"
+            />
+          </svg>
+          <svg
+            x-show="notification.type === 'error'"
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+          <span x-text="notification.message"></span>
+        </div>
+      </div>
+
+      <footer class="py-8 text-center">
+        <p class="text-rose-600/60 text-sm">Made with love for Women's Day</p>
+      </footer>
+    </div>
+
+    <script>
+      function tributeApp() {
+        return {
+          tributes: [],
+          loading: true,
+          showCreateModal: false,
+          filterCategory: "all",
+          submitting: false,
+          submitError: "",
+          notification: { show: false, message: "", type: "success" },
+
+          form: {
+            recipient_name: "",
+            sender_name: "",
+            message: "",
+            category: "",
+            flower_type: "",
+          },
+
+          fieldErrors: {
+            recipient_name: "",
+            sender_name: "",
+            message: "",
+            category: "",
+            flower_type: "",
+          },
+
+          categories: [
+            { value: "mother", label: "Mother" },
+            { value: "sister", label: "Sister" },
+            { value: "daughter", label: "Daughter" },
+            { value: "wife", label: "Wife" },
+            { value: "friend", label: "Friend" },
+            { value: "colleague", label: "Colleague" },
+            { value: "teacher", label: "Teacher" },
+            { value: "inspiration", label: "Inspiration" },
+          ],
+
+          flowers: [
+            { value: "rose", label: "Rose", emoji: "\uD83C\uDF39" },
+            { value: "tulip", label: "Tulip", emoji: "\uD83C\uDF37" },
+            { value: "lily", label: "Lily", emoji: "\uD83C\uDF3C" },
+            { value: "orchid", label: "Orchid", emoji: "\uD83C\uDF3A" },
+            { value: "sunflower", label: "Sunflower", emoji: "\uD83C\uDF3B" },
+            { value: "peony", label: "Peony", emoji: "\uD83C\uDF38" },
+            { value: "dahlia", label: "Dahlia", emoji: "\uD83D\uDCAE" },
+            { value: "magnolia", label: "Magnolia", emoji: "\u2728" },
+          ],
+
+          init() {
+            this.fetchTributes();
+          },
+
+          async fetchTributes() {
+            this.loading = true;
+            try {
+              const url =
+                this.filterCategory === "all"
+                  ? "/api/tributes"
+                  : `/api/tributes?category=${this.filterCategory}`;
+              const res = await fetch(url);
+              const data = await res.json();
+              if (data.success) {
+                this.tributes = data.data || [];
+              }
+            } catch (err) {
+              console.error("Failed to fetch tributes:", err);
+            } finally {
+              this.loading = false;
+            }
+          },
+
+          async validateField(field) {
+            const value = this.form[field];
+            try {
+              const res = await fetch("/api/validate", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ field, value }),
+              });
+              const data = await res.json();
+              this.fieldErrors[field] = data.valid ? "" : data.message;
+            } catch (err) {
+              console.error("Validation error:", err);
+            }
+          },
+
+          async submitTribute() {
+            this.submitting = true;
+            this.submitError = "";
+
+            await Promise.all([
+              this.validateField("recipient_name"),
+              this.validateField("sender_name"),
+              this.validateField("message"),
+              this.validateField("category"),
+              this.validateField("flower_type"),
+            ]);
+
+            const hasErrors = Object.values(this.fieldErrors).some(
+              (e) => e !== "",
+            );
+            if (hasErrors) {
+              this.submitting = false;
+              return;
+            }
+
+            try {
+              const res = await fetch("/api/tributes", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(this.form),
+              });
+              const data = await res.json();
+
+              if (data.success) {
+                this.showNotification(
+                  "Tribute planted successfully!",
+                  "success",
+                );
+                this.showCreateModal = false;
+                this.resetForm();
+                this.fetchTributes();
+              } else {
+                if (data.errors) {
+                  data.errors.forEach((err) => {
+                    this.fieldErrors[err.field] = err.message;
+                  });
+                }
+                this.submitError = data.message || "Failed to create tribute";
+              }
+            } catch (err) {
+              this.submitError = "Network error. Please try again.";
+            } finally {
+              this.submitting = false;
+            }
+          },
+
+          async deleteTribute(id) {
+            if (!confirm("Remove this tribute from the garden?")) return;
+
+            try {
+              const res = await fetch(`/api/tributes/${id}`, {
+                method: "DELETE",
+              });
+              const data = await res.json();
+
+              if (data.success) {
+                this.showNotification("Tribute removed", "success");
+                this.fetchTributes();
+              } else {
+                this.showNotification(
+                  data.message || "Failed to delete",
+                  "error",
+                );
+              }
+            } catch (err) {
+              this.showNotification("Network error", "error");
+            }
+          },
+
+          resetForm() {
+            this.form = {
+              recipient_name: "",
+              sender_name: "",
+              message: "",
+              category: "",
+              flower_type: "",
+            };
+            this.fieldErrors = {
+              recipient_name: "",
+              sender_name: "",
+              message: "",
+              category: "",
+              flower_type: "",
+            };
+            this.submitError = "";
+          },
+
+          showNotification(message, type = "success") {
+            this.notification = { show: true, message, type };
+            setTimeout(() => {
+              this.notification.show = false;
+            }, 3000);
+          },
+
+          getCategoryLabel(value) {
+            const cat = this.categories.find((c) => c.value === value);
+            return cat ? cat.label : value;
+          },
+
+          getCategoryColor(category) {
+            const colors = {
+              mother: "bg-rose-100 text-rose-700",
+              sister: "bg-pink-100 text-pink-700",
+              daughter: "bg-fuchsia-100 text-fuchsia-700",
+              wife: "bg-red-100 text-red-700",
+              friend: "bg-purple-100 text-purple-700",
+              colleague: "bg-blue-100 text-blue-700",
+              teacher: "bg-amber-100 text-amber-700",
+              inspiration: "bg-emerald-100 text-emerald-700",
+            };
+            return colors[category] || "bg-gray-100 text-gray-700";
+          },
+
+          getFlowerClass(type) {
+            return "";
+          },
+        };
+      }
+    </script>
+  </body>
+</html>
